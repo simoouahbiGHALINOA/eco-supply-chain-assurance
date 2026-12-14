@@ -78,3 +78,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-supply-chain-assurance) | [README](https://github.com/simoouahbiGHALINOA/eco-supply-chain-assurance#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-supply-chain-assurance/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🚚 Supply Chain Assurance
+
+**About 📦:** Supply Chain Assurance is an ECO-SYS project concept 🧩 for Defensive cybersecurity, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-supply-chain-assurance/](https://simoouahbighalinoa.github.io/eco-supply-chain-assurance/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧃
+
+🦜 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
