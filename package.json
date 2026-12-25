@@ -1,5 +1,5 @@
 {
-  "name": "eco-supply-chain-assurance",
+  "name": "@eco/supply-chain-assurance",
   "version": "1.0.0",
   "private": true,
   "type": "module",
